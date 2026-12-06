@@ -1,0 +1,62 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Markdown",
+  "scopeName": "text.html.markdown",
+  "fileTypes": ["md", "markdown", "mdx"],
+  "patterns": [
+    { "include": "#fenced-code" },
+    { "include": "#headings" },
+    { "include": "#blockquote" },
+    { "include": "#inline-code" },
+    { "include": "#bold" },
+    { "include": "#italic" },
+    { "include": "#links" },
+    { "include": "#lists" }
+  ],
+  "repository": {
+    "fenced-code": {
+      "patterns": [
+        {
+          "name": "markup.fenced_code.block.markdown",
+          "begin": "^```[A-Za-z0-9_+-]*\\s*$",
+          "end": "^```\\s*$"
+        }
+      ]
+    },
+    "headings": {
+      "patterns": [
+        { "name": "markup.heading.markdown", "match": "^#{1,6}\\s+.*$" }
+      ]
+    },
+    "blockquote": {
+      "patterns": [
+        { "name": "comment.quote.markdown", "match": "^>\\s?.*$" }
+      ]
+    },
+    "inline-code": {
+      "patterns": [
+        { "name": "markup.inline.raw.string.markdown", "match": "`[^`]+`" }
+      ]
+    },
+    "bold": {
+      "patterns": [
+        { "name": "keyword.bold.markdown", "match": "(\\*\\*[^*]+\\*\\*|__[^_]+__)" }
+      ]
+    },
+    "italic": {
+      "patterns": [
+        { "name": "comment.italic.markdown", "match": "(\\*[^*]+\\*|_[^_]+_)" }
+      ]
+    },
+    "links": {
+      "patterns": [
+        { "name": "entity.name.function.link.markdown", "match": "\\[[^\\]]+\\]\\([^)]+\\)" }
+      ]
+    },
+    "lists": {
+      "patterns": [
+        { "name": "constant.numeric.list.markdown", "match": "^\\s*([-*+]|[0-9]+\\.)\\s+" }
+      ]
+    }
+  }
+}

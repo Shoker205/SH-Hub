@@ -1,0 +1,109 @@
+{
+  "name": "ST Hub Light",
+  "type": "light",
+  "colors": {
+    "editor.background": "#FAFAFA",
+    "editor.foreground": "#18181B",
+    "editorCursor.foreground": "#E53945",
+    "editor.lineHighlightBackground": "#EFEFF2",
+    "editor.selectionBackground": "#F9D6D9",
+    "editorLineNumber.foreground": "#8C8C98",
+    "editorLineNumber.activeForeground": "#E53945",
+    "editorGutter.background": "#F4F4F6",
+    "editorIndentGuide.background": "#E2E2E8",
+    "editorIndentGuide.activeBackground": "#C2C2CC",
+    "editorBracketMatch.background": "#FBE4E6",
+    "editorBracketMatch.border": "#E53945",
+    "editor.findMatchBackground": "#F7BFC4",
+    "editor.findMatchHighlightBackground": "#FCE4E6"
+  },
+  "tokenColors": [
+    {
+      "settings": {
+        "foreground": "#18181B"
+      }
+    },
+    {
+      "scope": [
+        "comment",
+        "punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "#6E7781",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "keyword.control",
+        "storage.type",
+        "storage.modifier"
+      ],
+      "settings": {
+        "foreground": "#C92A37",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "scope": [
+        "string",
+        "string.quoted",
+        "punctuation.definition.string"
+      ],
+      "settings": {
+        "foreground": "#1B7F37"
+      }
+    },
+    {
+      "scope": [
+        "constant.numeric",
+        "constant.language",
+        "constant.character.escape"
+      ],
+      "settings": {
+        "foreground": "#B35900"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function",
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "#0969DA"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "support.type",
+        "entity.name.tag"
+      ],
+      "settings": {
+        "foreground": "#8A5A00"
+      }
+    },
+    {
+      "scope": [
+        "variable.parameter",
+        "entity.other.attribute-name",
+        "support.type.property-name"
+      ],
+      "settings": {
+        "foreground": "#6F42C1"
+      }
+    },
+    {
+      "scope": [
+        "markup.heading",
+        "entity.name.section"
+      ],
+      "settings": {
+        "foreground": "#C92A37",
+        "fontStyle": "bold"
+      }
+    }
+  ]
+}

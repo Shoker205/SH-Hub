@@ -1,0 +1,97 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Kotlin",
+  "scopeName": "source.kotlin",
+  "fileTypes": ["kt", "kts"],
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#strings" },
+    { "include": "#annotations" },
+    { "include": "#keywords" },
+    { "include": "#storage" },
+    { "include": "#constants" },
+    { "include": "#types" },
+    { "include": "#functions" },
+    { "include": "#numbers" },
+    { "include": "#operators" }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        { "name": "comment.line.double-slash.kotlin", "match": "//.*$" },
+        { "name": "comment.block.kotlin", "begin": "/\\*", "end": "\\*/" }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.triple.kotlin",
+          "begin": "\"\"\"",
+          "end": "\"\"\""
+        },
+        {
+          "name": "string.quoted.double.kotlin",
+          "begin": "\"",
+          "end": "\"|$",
+          "patterns": [
+            { "name": "constant.character.escape.kotlin", "match": "\\\\." }
+          ]
+        },
+        {
+          "name": "string.quoted.single.kotlin",
+          "begin": "'",
+          "end": "'|$",
+          "patterns": [
+            { "name": "constant.character.escape.kotlin", "match": "\\\\." }
+          ]
+        }
+      ]
+    },
+    "annotations": {
+      "patterns": [
+        { "name": "entity.name.function.annotation.kotlin", "match": "@[A-Za-z_][A-Za-z0-9_:]*" }
+      ]
+    },
+    "keywords": {
+      "patterns": [
+        {
+          "name": "keyword.control.kotlin",
+          "match": "\\b(as|break|by|catch|constructor|continue|delegate|do|else|finally|for|if|import|in|init|is|package|return|super|this|throw|try|when|where|while)\\b"
+        }
+      ]
+    },
+    "storage": {
+      "patterns": [
+        {
+          "name": "storage.type.kotlin",
+          "match": "\\b(abstract|actual|annotation|class|companion|const|crossinline|data|enum|expect|external|fun|infix|inline|inner|interface|internal|lateinit|noinline|object|open|operator|out|override|private|protected|public|reified|sealed|suspend|tailrec|typealias|val|var|vararg)\\b"
+        }
+      ]
+    },
+    "constants": {
+      "patterns": [
+        { "name": "constant.language.kotlin", "match": "\\b(true|false|null|Unit|Nothing|Any)\\b" }
+      ]
+    },
+    "types": {
+      "patterns": [
+        { "name": "entity.name.type.kotlin", "match": "\\b[A-Z][A-Za-z0-9_]*\\b" }
+      ]
+    },
+    "functions": {
+      "patterns": [
+        { "name": "entity.name.function.kotlin", "match": "\\b([a-z_][A-Za-z0-9_]*)(?=\\s*\\()" }
+      ]
+    },
+    "numbers": {
+      "patterns": [
+        { "name": "constant.numeric.kotlin", "match": "\\b(0[xX][0-9a-fA-F_]+|0[bB][01_]+|[0-9][0-9_]*(\\.[0-9_]+)?[fFuUlL]?)\\b" }
+      ]
+    },
+    "operators": {
+      "patterns": [
+        { "name": "keyword.operator.kotlin", "match": "(->|\\?:|!!|::|===|!==|==|!=|<=|>=|&&|\\|\\||\\.\\.|[+\\-*/%=<>!&|^?:])" }
+      ]
+    }
+  }
+}

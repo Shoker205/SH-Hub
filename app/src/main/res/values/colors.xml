@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="oled_black">#FF000000</color>
+    <color name="oled_near_black">#FF050505</color>
+    <color name="oled_surface">#FF0F0F0F</color>
+    <color name="slant_red">#FFE53945</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

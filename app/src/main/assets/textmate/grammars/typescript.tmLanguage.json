@@ -1,0 +1,109 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "TypeScript",
+  "scopeName": "source.ts",
+  "fileTypes": ["ts", "tsx", "mts", "cts"],
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#strings" },
+    { "include": "#keywords" },
+    { "include": "#storage" },
+    { "include": "#types" },
+    { "include": "#constants" },
+    { "include": "#functions" },
+    { "include": "#numbers" },
+    { "include": "#operators" }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        { "name": "comment.line.double-slash.ts", "match": "//.*$" },
+        { "name": "comment.block.ts", "begin": "/\\*", "end": "\\*/" }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.template.ts",
+          "begin": "`",
+          "end": "`",
+          "patterns": [
+            { "name": "constant.character.escape.ts", "match": "\\\\." }
+          ]
+        },
+        {
+          "name": "string.quoted.double.ts",
+          "begin": "\"",
+          "end": "\"|$",
+          "patterns": [
+            { "name": "constant.character.escape.ts", "match": "\\\\." }
+          ]
+        },
+        {
+          "name": "string.quoted.single.ts",
+          "begin": "'",
+          "end": "'|$",
+          "patterns": [
+            { "name": "constant.character.escape.ts", "match": "\\\\." }
+          ]
+        }
+      ]
+    },
+    "keywords": {
+      "patterns": [
+        {
+          "name": "keyword.control.ts",
+          "match": "\\b(as|async|await|break|case|catch|continue|declare|default|delete|do|else|export|extends|finally|for|from|if|implements|import|in|infer|instanceof|is|keyof|module|namespace|new|of|override|readonly|require|return|satisfies|static|super|switch|this|throw|try|typeof|void|while|yield)\\b"
+        }
+      ]
+    },
+    "storage": {
+      "patterns": [
+        {
+          "name": "storage.type.ts",
+          "match": "\\b(var|let|const|function|class|interface|type|enum|private|protected|public|abstract)\\b"
+        }
+      ]
+    },
+    "types": {
+      "patterns": [
+        {
+          "name": "support.type.primitive.ts",
+          "match": "\\b(string|number|boolean|any|unknown|never|object|symbol|bigint|Record|Partial|Required|Readonly|Pick|Omit|Promise|Array|Map|Set)\\b"
+        }
+      ]
+    },
+    "constants": {
+      "patterns": [
+        {
+          "name": "constant.language.ts",
+          "match": "\\b(true|false|null|undefined|NaN|Infinity)\\b"
+        }
+      ]
+    },
+    "functions": {
+      "patterns": [
+        {
+          "name": "entity.name.function.ts",
+          "match": "\\b([A-Za-z_$][A-Za-z0-9_$]*)(?=\\s*(<[^>]*>)?\\s*\\()"
+        }
+      ]
+    },
+    "numbers": {
+      "patterns": [
+        {
+          "name": "constant.numeric.ts",
+          "match": "\\b(0[xX][0-9a-fA-F_]+|0[bB][01_]+|0[oO][0-7_]+|[0-9]+(\\.[0-9]+)?([eE][+-]?[0-9]+)?n?)\\b"
+        }
+      ]
+    },
+    "operators": {
+      "patterns": [
+        {
+          "name": "keyword.operator.ts",
+          "match": "(=>|===|!==|==|!=|<=|>=|&&|\\|\\||\\?\\?|\\.\\.\\.|[+\\-*/%=<>!&|^~?:])"
+        }
+      ]
+    }
+  }
+}

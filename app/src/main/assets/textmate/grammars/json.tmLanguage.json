@@ -1,0 +1,62 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "JSON",
+  "scopeName": "source.json",
+  "fileTypes": ["json", "jsonc"],
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#object-key" },
+    { "include": "#strings" },
+    { "include": "#numbers" },
+    { "include": "#constants" }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        { "name": "comment.line.double-slash.json", "match": "//.*$" },
+        { "name": "comment.block.json", "begin": "/\\*", "end": "\\*/" }
+      ]
+    },
+    "object-key": {
+      "patterns": [
+        {
+          "match": "(\"(?:\\\\.|[^\"\\\\])*\")\\s*(?=:)",
+          "captures": {
+            "1": { "name": "support.type.property-name.json" }
+          }
+        }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.double.json",
+          "begin": "\"",
+          "end": "\"|$",
+          "patterns": [
+            {
+              "name": "constant.character.escape.json",
+              "match": "\\\\([\"\\\\/bfnrt]|u[0-9a-fA-F]{4})"
+            }
+          ]
+        }
+      ]
+    },
+    "numbers": {
+      "patterns": [
+        {
+          "name": "constant.numeric.json",
+          "match": "-?(0|[1-9]\\d*)(\\.\\d+)?([eE][+-]?\\d+)?"
+        }
+      ]
+    },
+    "constants": {
+      "patterns": [
+        {
+          "name": "constant.language.json",
+          "match": "\\b(true|false|null)\\b"
+        }
+      ]
+    }
+  }
+}

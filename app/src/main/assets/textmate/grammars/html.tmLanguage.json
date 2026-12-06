@@ -1,0 +1,72 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "HTML",
+  "scopeName": "text.html.basic",
+  "fileTypes": ["html", "htm", "xhtml"],
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#doctype" },
+    { "include": "#tags" },
+    { "include": "#entities" }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.block.html",
+          "begin": "<!--",
+          "end": "-->"
+        }
+      ]
+    },
+    "doctype": {
+      "patterns": [
+        {
+          "name": "meta.tag.sgml.doctype.html",
+          "begin": "<!(?i:doctype)",
+          "end": ">"
+        }
+      ]
+    },
+    "tags": {
+      "patterns": [
+        {
+          "name": "meta.tag.any.html",
+          "begin": "(</?)([A-Za-z][A-Za-z0-9:-]*)",
+          "beginCaptures": {
+            "1": { "name": "punctuation.definition.tag.begin.html" },
+            "2": { "name": "entity.name.tag.html" }
+          },
+          "end": "(/?>)",
+          "endCaptures": {
+            "1": { "name": "punctuation.definition.tag.end.html" }
+          },
+          "patterns": [
+            {
+              "name": "entity.other.attribute-name.html",
+              "match": "\\b([A-Za-z_:][A-Za-z0-9_.:-]*)\\b"
+            },
+            {
+              "name": "string.quoted.double.html",
+              "begin": "\"",
+              "end": "\""
+            },
+            {
+              "name": "string.quoted.single.html",
+              "begin": "'",
+              "end": "'"
+            }
+          ]
+        }
+      ]
+    },
+    "entities": {
+      "patterns": [
+        {
+          "name": "constant.character.entity.html",
+          "match": "&([a-zA-Z0-9]+|#[0-9]+|#[xX][0-9a-fA-F]+);"
+        }
+      ]
+    }
+  }
+}

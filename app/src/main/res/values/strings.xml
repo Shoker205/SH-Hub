@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ST Hub</string>
+    <string name="app_full_name">SlantTech Hub</string>
+    <string name="app_vendor">SlantTech</string>
+    <string name="stage_badge">ЭТАП 2 · ДИЗАЙН-СИСТЕМА И НАВИГАЦИЯ</string>
+
+    <!-- Navigation Sections -->
+    <string name="nav_home">Главная</string>
+    <string name="nav_projects">Проекты</string>
+    <string name="nav_terminal">Терминал</string>
+    <string name="nav_servers">Серверы</string>
+    <string name="nav_settings">Настройки</string>
+
+    <!-- Home Screen -->
+    <string name="home_subtitle">Локальный центр разработки и управления средами</string>
+    <string name="home_section_device_status">Состояние устройства и ядра</string>
+    <string name="home_hub_state_ready">Готов · База этапа 2</string>
+    <string name="home_metric_projects">Проекты</string>
+    <string name="home_metric_processes">Процессы</string>
+    <string name="home_metric_servers">Серверы</string>
+    <string name="home_metric_tunnels">Туннели</string>
+
+    <string name="home_section_resources">Мониторинг ресурсов</string>
+    <string name="home_resource_ram">Оперативная память</string>
+    <string name="home_resource_storage">Внутреннее хранилище</string>
+    <string name="home_resource_load">Нагрузка устройства</string>
+    <string name="home_resource_awaiting">Ожидание Resource Monitor (Этап 3+)</string>
+
+    <string name="home_section_projects">Проекты</string>
+    <string name="home_projects_open_all">Открыть раздел</string>
+    <string name="home_projects_empty_title">Проекты ещё не подключены</string>
+    <string name="home_projects_empty_desc">Список отобразит рабочие пространства с типом, путём хранения и статусом после подключения Project Core.</string>
+    <string name="home_projects_go_to_section">Перейти в проекты</string>
+
+    <!-- Projects / Terminal / Servers Foundation Screens -->
+    <string name="projects_section_title">Рабочие пространства</string>
+    <string name="projects_subtitle">Управление проектами, путями и конфигурациями</string>
+    <string name="projects_foundation_notice">Экран готов к подключению Project Core и File System. На этапе 2 база данных и локальное хранилище проектов не активированы.</string>
+    <string name="projects_quick_filter_hint">Поиск по названию или пути (будет подключён к Project Core)</string>
+
+    <string name="terminal_section_title">Терминальные сессии</string>
+    <string name="terminal_subtitle">Независимый локальный терминал без привязки к Termux</string>
+    <string name="terminal_foundation_notice">Подготовлена визуальная оболочка. Подключение Terminal Engine, Process Engine и PTY-моста запланировано на последующие этапы.</string>
+
+    <string name="servers_section_title">Серверы и туннели</string>
+    <string name="servers_subtitle">Локальный хостинг, порты и сетевые туннели</string>
+    <string name="servers_foundation_notice">Каркас раздела для Hosting Engine, Tunnel Engine и Network Monitor. Запуск серверов и туннелей будет реализован на профильных этапах.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_subtitle">Оформление, платформа и подготовка модулей</string>
+    <string name="settings_section_appearance">Внешний вид</string>
+    <string name="settings_theme_title">Тема приложения</string>
+    <string name="settings_theme_oled">OLED Black</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_theme_system">Система</string>
+    <string name="settings_accent_title">Акцент SlantTech</string>
+    <string name="settings_accent_desc">Фирменный красный #E53945 применяется в обеих темах</string>
+    <string name="settings_compact_title">Компактная нижняя панель</string>
+    <string name="settings_compact_desc">Навигация иконками с системными отступами</string>
+
+    <string name="settings_section_app">Приложение и платформа</string>
+    <string name="settings_app_info_title">Информация о приложении</string>
+    <string name="settings_app_info_subtitle">Версия, ABI, SDK и реестр модулей этапа 1</string>
+    <string name="settings_notifications_title">Управление уведомлениями</string>
+    <string name="settings_notifications_subtitle">Каналы Process, Hosting и Tunnel Foreground Services</string>
+    <string name="settings_integrations_title">Будущие интеграции</string>
+    <string name="settings_integrations_subtitle">Git, локальные рантаймы, туннели и мосты устройства</string>
+    <string name="settings_security_title">Безопасность</string>
+    <string name="settings_security_subtitle">Изоляция песочницы, разрешения и будущий Keystore</string>
+
+    <!-- Shared / Dialogs / Accessibility -->
+    <string name="action_close">Закрыть</string>
+    <string name="action_architecture">Архитектура (15)</string>
+    <string name="status_ready">Готов</string>
+    <string name="status_contract">Контракт</string>
+    <string name="status_active">Активен</string>
+    <string name="cd_hub_emblem">Логотип ядра ST Hub</string>
+    <string name="cd_dismiss_banner">Скрыть уведомление</string>
+    <string name="cd_open_project">Открыть проект</string>
+    <string name="cd_expand_module">Раскрыть детали модуля</string>
+
+    <!-- Stage 1 Compatibility Strings -->
+    <string name="section_platform_environment">ANDROID PLATFORM LAYER</string>
+    <string name="section_module_boundaries">АРХИТЕКТУРНЫЕ ГРАНИЦЫ (%1$d)</string>
+    <string name="label_primary_abi">Основной ABI</string>
+    <string name="label_supported_abis">Поддерживаемые ABI</string>
+    <string name="label_android_api">Версия Android</string>
+    <string name="label_storage_root">Корень рабочих пространств</string>
+    <string name="label_responsibilities">Ответственность</string>
+    <string name="label_interacts_with">Взаимодействует с</string>
+    <string name="label_provides">Контракты</string>
+    <string name="label_dependencies">Зависимости</string>
+    <string name="status_contract_ready">CONTRACT READY</string>
+    <string name="status_platform_active">PLATFORM ACTIVE</string>
+    <string name="filter_all">Все</string>
+    <string name="filter_core">Core</string>
+    <string name="filter_engine">Engines</string>
+    <string name="filter_platform">Platform</string>
+
+    <!-- Stage 4: Projects & File System -->
+    <string name="projects_tab_active">Активные (%1$d)</string>
+    <string name="projects_tab_archived">Архив (%1$d)</string>
+    <string name="projects_search_hint">Поиск по названию, типу или пути</string>
+    <string name="projects_action_create">Создать</string>
+    <string name="projects_action_import_zip">Импорт ZIP</string>
+    <string name="projects_action_connect_saf">Внешняя папка</string>
+    <string name="projects_empty_active_title">Проекты ещё не созданы</string>
+    <string name="projects_empty_active_desc">Создайте новый проект с шаблоном, импортируйте ZIP-архив или подключите внешнюю папку через SAF.</string>
+    <string name="projects_empty_archived_title">Архив пуст</string>
+    <string name="projects_empty_archived_desc">Архивированные проекты сохраняются здесь вместе со своей файловой структурой.</string>
+    <string name="projects_empty_search_title">Ничего не найдено</string>
+    <string name="projects_empty_search_desc">Попробуйте изменить поисковый запрос.</string>
+
+    <string name="projects_storage_internal">Внутренний</string>
+    <string name="projects_storage_external">SAF</string>
+    <string name="projects_sync_in_sync">Синхронизирован</string>
+    <string name="projects_sync_syncing">Синхронизация</string>
+    <string name="projects_sync_conflict">Конфликты: %1$d</string>
+    <string name="projects_sync_error">Ошибка синхр.</string>
+
+    <string name="projects_create_title">Новый проект</string>
+    <string name="projects_create_mode_internal">Внутри ST Hub</string>
+    <string name="projects_create_mode_saf">Внешняя папка (SAF)</string>
+    <string name="projects_field_name">Название проекта</string>
+    <string name="projects_field_name_hint">Например: api-service</string>
+    <string name="projects_field_desc">Описание (необязательно)</string>
+    <string name="projects_field_desc_hint">Краткое описание проекта</string>
+    <string name="projects_field_type">Тип шаблона</string>
+    <string name="projects_saf_connect_note">ST Hub создаст изолированную рабочую копию внутри STHub/Projects и настроит безопасную синхронизацию с выбранной папкой.</string>
+    <string name="projects_saf_pick_folder">Выбрать папку (SAF)</string>
+
+    <string name="projects_rename_title">Переименовать проект</string>
+    <string name="projects_delete_title">Удалить проект?</string>
+    <string name="projects_delete_confirm">Удалить</string>
+    <string name="projects_delete_warning_links">Внимание: связаны процессы (%1$d) и серверы (%2$d).</string>
+    <string name="projects_delete_working_copy">Удалить внутреннюю рабочую копию из STHub/Projects</string>
+    <string name="projects_delete_external_safe">Внешняя оригинальная папка SAF и резервные копии не будут удалены.</string>
+    <string name="projects_archive_action">Архивировать</string>
+    <string name="projects_restore_action">Восстановить</string>
+    <string name="projects_export_title">Экспорт проекта в ZIP</string>
+    <string name="projects_export_exclude_heavy">Исключать node_modules, .venv, __pycache__, кэш и временные папки</string>
+    <string name="projects_export_git_preserved">Каталог .git всегда сохраняется в архиве.</string>
+    <string name="projects_export_to_picker">Выбрать место (SAF)</string>
+    <string name="projects_export_to_downloads">В STHub/Downloads</string>
+
+    <!-- Workspace File Manager & Sync -->
+    <string name="workspace_back">Назад к проектам</string>
+    <string name="workspace_root_crumb">Корень</string>
+    <string name="workspace_search_files_hint">Поиск файлов в проекте</string>
+    <string name="workspace_new_file">Новый файл</string>
+    <string name="workspace_new_folder">Новая папка</string>
+    <string name="workspace_sort_name_asc">Имя (А-Я)</string>
+    <string name="workspace_sort_name_desc">Имя (Я-А)</string>
+    <string name="workspace_sort_size_desc">Размер</string>
+    <string name="workspace_sort_modified_desc">Изменён</string>
+    <string name="workspace_empty_dir">Папка пуста</string>
+    <string name="workspace_multi_selected">Выбрано: %1$d</string>
+    <string name="workspace_copy_here">Копировать сюда</string>
+    <string name="workspace_move_here">Переместить сюда</string>
+    <string name="workspace_delete_selected">Удалить</string>
+    <string name="workspace_clear_selection">Снять выбор</string>
+    <string name="workspace_rename_entry">Переименовать</string>
+    <string name="workspace_copy_entry">Копировать</string>
+    <string name="workspace_move_entry">Переместить</string>
+    <string name="workspace_details_entry">Свойства</string>
+    <string name="workspace_delete_entry">Удалить</string>
+    <string name="workspace_entry_name_hint">Имя файла или папки</string>
+    <string name="workspace_confirm_delete_files">Удалить выбранные элементы (%1$d) из рабочей копии?</string>
+    <string name="workspace_details_title">Свойства элемента</string>
+
+    <string name="workspace_sync_section">Синхронизация с оригиналом (SAF)</string>
+    <string name="workspace_sync_bidirectional">Синхронизировать</string>
+    <string name="workspace_sync_pull">Забрать из оригинала</string>
+    <string name="workspace_sync_push">Отправить в оригинал</string>
+    <string name="workspace_sync_conflicts_btn">Конфликты (%1$d)</string>
+    <string name="workspace_conflicts_title">Конфликты синхронизации</string>
+    <string name="workspace_conflict_keep_local">Рабочая копия</string>
+    <string name="workspace_conflict_keep_source">Оригинал SAF</string>
+    <string name="workspace_operation_cancel">Отмена</string>
+    <string name="cd_project_menu">Меню проекта</string>
+    <string name="cd_file_menu">Меню файла</string>
+    <string name="cd_sort_files">Сортировка файлов</string>
+
+    <!-- Stage 5: Code Editor (Sora Editor) -->
+    <string name="editor_title_empty">Редактор кода</string>
+    <string name="editor_back">Назад</string>
+    <string name="editor_save">Сохранить</string>
+    <string name="editor_save_all">Сохранить все</string>
+    <string name="editor_undo">Отменить</string>
+    <string name="editor_redo">Повторить</string>
+    <string name="editor_more">Меню редактора</string>
+    <string name="editor_search_replace">Поиск и замена</string>
+    <string name="editor_jump_to_line">Перейти к строке</string>
+    <string name="editor_language">Язык подсветки</string>
+    <string name="editor_settings">Настройки редактора</string>
+    <string name="editor_open_external">Открыть файл (SAF)</string>
+    <string name="editor_new_file">Новый файл</string>
+    <string name="editor_close_tab">Закрыть вкладку</string>
+    <string name="editor_close_all_tabs">Закрыть все вкладки</string>
+    <string name="editor_open_in_editor">Открыть в редакторе</string>
+    <string name="editor_open_short">Редактор</string>
+
+    <string name="editor_search_hint">Найти в файле…</string>
+    <string name="editor_replace_hint">Заменить на…</string>
+    <string name="editor_replace_one">Заменить</string>
+    <string name="editor_replace_all">Все</string>
+    <string name="editor_find_prev">Предыдущее совпадение</string>
+    <string name="editor_find_next">Следующее совпадение</string>
+
+    <string name="editor_jump_line_hint">Номер строки (1–%1$d)</string>
+    <string name="editor_jump_action">Перейти</string>
+
+    <string name="editor_unsaved_title">Несохранённые изменения</string>
+    <string name="editor_unsaved_single">Сохранить изменения в файле «%1$s» перед закрытием?</string>
+    <string name="editor_unsaved_multi">Есть несохранённые вкладки (%1$d). Сохранить перед закрытием?</string>
+    <string name="editor_discard_changes">Не сохранять</string>
+
+    <string name="editor_draft_title">Найден несохранённый черновик</string>
+    <string name="editor_draft_message">Для «%1$s» сохранился черновик автосохранения. Восстановить его вместо версии на диске?</string>
+    <string name="editor_draft_restore">Восстановить</string>
+    <string name="editor_draft_discard">Открыть оригинал</string>
+
+    <string name="editor_large_file_title">Большой файл</string>
+    <string name="editor_large_file_message">Файл «%1$s» имеет размер %2$s. Открытие больших файлов может занять больше памяти. Продолжить?</string>
+    <string name="editor_large_file_confirm">Открыть всё равно</string>
+
+    <string name="editor_empty_subtitle">Откройте файл из рабочего пространства проекта или выберите внешний файл устройства.</string>
+    <string name="editor_orphan_drafts_title">Черновики после предыдущей сессии (%1$d)</string>
+
+    <string name="editor_setting_font_size">Размер шрифта (%1$d sp)</string>
+    <string name="editor_setting_tab_size">Размер табуляции</string>
+    <string name="editor_setting_word_wrap">Перенос длинных строк</string>
+    <string name="editor_setting_line_numbers">Номера строк</string>
+    <string name="editor_setting_highlight_line">Подсветка текущей строки</string>
+    <string name="editor_setting_auto_pairs">Автозакрытие скобок и кавычек</string>
+    <string name="editor_setting_autocomplete">Базовое автодополнение</string>
+    <string name="editor_setting_autosave">Автосохранение черновиков</string>
+    <string name="editor_setting_symbol_bar">Панель символов над клавиатурой</string>
+
+    <!-- Stage 6: Runtime Manager & Web Preview -->
+    <string name="runtime_manager_title">Runtime Manager</string>
+    <string name="runtime_manager_subtitle">Изолированные среды выполнения и версии проектов</string>
+    <string name="runtime_settings_entry_title">Управление Runtime</string>
+    <string name="runtime_settings_entry_subtitle">Python, Node.js, Web HTTP/Preview и Android Shell</string>
+    <string name="runtime_tab_installed">Установленные</string>
+    <string name="runtime_tab_store">Каталог</string>
+    <string name="runtime_tab_policies">Настройки</string>
+    <string name="runtime_sync_index">Обновить индекс</string>
+    <string name="runtime_install_btn">Установить</string>
+    <string name="runtime_update_btn">Обновить</string>
+    <string name="runtime_verify_btn">Проверить</string>
+    <string name="runtime_env_btn">Среда</string>
+    <string name="runtime_remove_btn">Удалить</string>
+    <string name="runtime_set_default_btn">По умолчанию</string>
+    <string name="runtime_default_badge">По умолчанию</string>
+    <string name="runtime_status_verified">Проверен</string>
+    <string name="runtime_status_failed">Ошибка</string>
+    <string name="runtime_status_corrupted">Повреждён</string>
+    <string name="runtime_status_installing">Установка…</string>
+    <string name="runtime_status_installed">Установлен</string>
+    <string name="runtime_status_not_installed">Не установлен</string>
+    <string name="runtime_confirm_install_title">Подтвердить установку</string>
+    <string name="runtime_confirm_install_btn">Скачать и установить</string>
+    <string name="runtime_verification_title">Отчёт проверки Runtime</string>
+    <string name="runtime_remove_confirm_title">Удалить Runtime?</string>
+    <string name="runtime_remove_force_btn">Удалить всё равно</string>
+    <string name="runtime_env_title">Переменные окружения</string>
+    <string name="runtime_env_add">Добавить переменную</string>
+    <string name="runtime_policy_block_mobile">Запретить крупные загрузки по мобильной сети</string>
+    <string name="runtime_policy_block_mobile_desc">Блокирует скачивание архивов &gt; 10 МБ при активном сотовом соединении</string>
+    <string name="runtime_policy_wifi_auto">Автоустановка по Wi-Fi (с разрешения)</string>
+    <string name="runtime_policy_wifi_auto_desc">Только если включено вручную; по умолчанию все установки требуют подтверждения</string>
+    <string name="runtime_shell_disclaimer">Android Shell (/system/bin/sh + Toybox) не является полноценным Linux-дистрибутивом.</string>
+
+    <string name="project_runtime_section">Среда выполнения проекта</string>
+    <string name="project_runtime_configure">Настроить Runtime</string>
+    <string name="project_runtime_mode_auto">Авто</string>
+    <string name="project_runtime_mode_manual">Вручную</string>
+    <string name="project_runtime_open_manager">Открыть Runtime Manager</string>
+    <string name="project_runtime_web_preview">Web-предпросмотр</string>
+    <string name="web_preview_title">Web Предпросмотр</string>
+    <string name="web_preview_start_server">Запустить HTTP</string>
+    <string name="web_preview_stop_server">Остановить HTTP</string>
+    <string name="web_preview_reload">Обновить страницу</string>
+</resources>
+

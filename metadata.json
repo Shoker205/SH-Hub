@@ -1,0 +1,6 @@
+{
+  "name": "ST Hub",
+  "description": "SlantTech Hub — modular native Android workspace foundation for projects, runtimes, processes, terminals, servers, tunnels, and device telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

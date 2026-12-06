@@ -1,0 +1,82 @@
+{
+  "languages": [
+    {
+      "name": "python",
+      "scopeName": "source.python",
+      "grammar": "textmate/grammars/python.tmLanguage.json",
+      "languageConfiguration": "textmate/configs/hash.language-configuration.json"
+    },
+    {
+      "name": "javascript",
+      "scopeName": "source.js",
+      "grammar": "textmate/grammars/javascript.tmLanguage.json",
+      "languageConfiguration": "textmate/configs/cstyle.language-configuration.json"
+    },
+    {
+      "name": "typescript",
+      "scopeName": "source.ts",
+      "grammar": "textmate/grammars/typescript.tmLanguage.json",
+      "languageConfiguration": "textmate/configs/cstyle.language-configuration.json"
+    },
+    {
+      "name": "html",
+      "scopeName": "text.html.basic",
+      "grammar": "textmate/grammars/html.tmLanguage.json",
+      "languageConfiguration": "textmate/configs/markup.language-configuration.json"
+    },
+    {
+      "name": "css",
+      "scopeName": "source.css",
+      "grammar": "textmate/grammars/css.tmLanguage.json",
+      "languageConfiguration": "textmate/configs/cstyle.language-configuration.json"
+    },
+    {
+      "name": "json",
+      "scopeName": "source.json",
+      "grammar": "textmate/grammars/json.tmLanguage.json",
+      "languageConfiguration": "textmate/configs/cstyle.language-configuration.json"
+    },
+    {
+      "name": "xml",
+      "scopeName": "text.xml",
+      "grammar": "textmate/grammars/xml.tmLanguage.json",
+      "languageConfiguration": "textmate/configs/markup.language-configuration.json"
+    },
+    {
+      "name": "yaml",
+      "scopeName": "source.yaml",
+      "grammar": "textmate/grammars/yaml.tmLanguage.json",
+      "languageConfiguration": "textmate/configs/hash.language-configuration.json"
+    },
+    {
+      "name": "shellscript",
+      "scopeName": "source.shell",
+      "grammar": "textmate/grammars/shell.tmLanguage.json",
+      "languageConfiguration": "textmate/configs/hash.language-configuration.json"
+    },
+    {
+      "name": "markdown",
+      "scopeName": "text.html.markdown",
+      "grammar": "textmate/grammars/markdown.tmLanguage.json",
+      "languageConfiguration": "textmate/configs/markup.language-configuration.json"
+    },
+    {
+      "name": "kotlin",
+      "scopeName": "source.kotlin",
+      "grammar": "textmate/grammars/kotlin.tmLanguage.json",
+      "languageConfiguration": "textmate/configs/cstyle.language-configuration.json"
+    },
+    {
+      "name": "java",
+      "scopeName": "source.java",
+      "grammar": "textmate/grammars/java.tmLanguage.json",
+      "languageConfiguration": "textmate/configs/cstyle.language-configuration.json"
+    },
+    {
+      "name": "sql",
+      "scopeName": "source.sql",
+      "grammar": "textmate/grammars/sql.tmLanguage.json",
+      "languageConfiguration": "textmate/configs/sql.language-configuration.json"
+    }
+  ]
+}
